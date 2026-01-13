@@ -23,4 +23,5 @@ test.only('Right click and double click demo', async ({ page }) => {
   await expect(page.locator("//textarea")).toBeVisible();
 
   console.log('🎯 Test Completed Successfully — Double Click and Right Click actions executed.');
+  
 });
