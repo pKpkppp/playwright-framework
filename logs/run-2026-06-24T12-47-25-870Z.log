@@ -1,0 +1,7 @@
+2026-06-24T12:47:27.505Z Run started: 2026-06-24T12:47:25.870Z
+2026-06-24T12:47:27.505Z Total tests: 1
+2026-06-24T12:47:27.505Z Workers: 1
+2026-06-24T12:47:44.114Z PASSED |  > chromium > Edit student.spec.js > Edit Student Name | 15037ms
+2026-06-24T12:47:44.894Z Run finished: 2026-06-24T12:47:44.877Z
+2026-06-24T12:47:44.894Z Status: passed
+2026-06-24T12:47:44.894Z Summary: C:\Users\PrashantKumar\Desktop\Automation Framework\Playwright Automation Setu OS\reports\summary-2026-06-24T12-47-25-870Z.json

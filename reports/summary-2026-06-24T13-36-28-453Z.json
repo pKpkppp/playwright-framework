@@ -1,0 +1,28 @@
+{
+  "runId": "2026-06-24T13-36-28-453Z",
+  "startedAt": "2026-06-24T13:36:28.453Z",
+  "endedAt": "2026-06-24T13:37:14.745Z",
+  "status": "failed",
+  "total": 1,
+  "passed": 0,
+  "failed": 1,
+  "skipped": 0,
+  "timedOut": 0,
+  "interrupted": 0,
+  "tests": [
+    {
+      "title": " > chromium > StudentDetail.spec.js > Student Documents Validation",
+      "status": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 41609,
+      "retry": 0,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('img').first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('img').first()\u001b[22m\n"
+      ],
+      "attachments": [
+        "screenshots\\chromium-StudentDetail-spec-js-Student-Documents-Validation-2026-06-24T13-36-28-453Z.png",
+        "screenshots\\chromium-StudentDetail-spec-js-Student-Documents-Validation-2026-06-24T13-36-28-453Z.png"
+      ]
+    }
+  ]
+}

@@ -7,7 +7,19 @@
         "playwright",
         "run-test-mcp-server"
       ]
+    },
+
+    "ado": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-server-azuredevops",
+        "https://dev.azure.com/4PLC/"
+      ],
+      "env": {
+        "LOG_LEVEL": "debug"
+      }
     }
-  },
-  "inputs": []
-}
+  }
+} 

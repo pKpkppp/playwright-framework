@@ -1,0 +1,7 @@
+2026-06-26T06:57:36.464Z Run started: 2026-06-26T06:57:36.290Z
+2026-06-26T06:57:36.464Z Total tests: 1
+2026-06-26T06:57:36.464Z Workers: 1
+2026-06-26T06:58:35.708Z PASSED |  > chromium > Add University.spec.js > Create University | 57673ms
+2026-06-26T06:58:36.115Z Run finished: 2026-06-26T06:58:36.107Z
+2026-06-26T06:58:36.115Z Status: passed
+2026-06-26T06:58:36.115Z Summary: C:\Users\PrashantKumar\Desktop\Automation Framework\Playwright Automation Setu OS\reports\summary-2026-06-26T06-57-36-290Z.json

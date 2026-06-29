@@ -1,0 +1,7 @@
+2026-06-25T11:00:17.546Z Run started: 2026-06-25T11:00:16.509Z
+2026-06-25T11:00:17.546Z Total tests: 1
+2026-06-25T11:00:17.546Z Workers: 1
+2026-06-25T11:00:52.621Z PASSED |  > chromium > Add Blogs.spec.js > test | 32947ms
+2026-06-25T11:00:53.098Z Run finished: 2026-06-25T11:00:53.085Z
+2026-06-25T11:00:53.098Z Status: passed
+2026-06-25T11:00:53.098Z Summary: C:\Users\PrashantKumar\Desktop\Automation Framework\Playwright Automation Setu OS\reports\summary-2026-06-25T11-00-16-509Z.json

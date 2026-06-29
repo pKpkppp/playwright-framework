@@ -1,0 +1,25 @@
+{
+  "runId": "2026-06-25T11-00-16-509Z",
+  "startedAt": "2026-06-25T11:00:16.509Z",
+  "endedAt": "2026-06-25T11:00:53.085Z",
+  "status": "passed",
+  "total": 1,
+  "passed": 1,
+  "failed": 0,
+  "skipped": 0,
+  "timedOut": 0,
+  "interrupted": 0,
+  "tests": [
+    {
+      "title": " > chromium > Add Blogs.spec.js > test",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 32947,
+      "retry": 0,
+      "errors": [],
+      "attachments": [
+        "screenshots\\chromium-Add-Blogs-spec-js-test-2026-06-25T11-00-16-509Z.png"
+      ]
+    }
+  ]
+}

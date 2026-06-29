@@ -1,0 +1,13 @@
+{
+  "runId": "2026-06-24T12-41-31-905Z",
+  "startedAt": "2026-06-24T12:41:31.905Z",
+  "endedAt": "2026-06-24T12:41:32.636Z",
+  "status": "passed",
+  "total": 0,
+  "passed": 0,
+  "failed": 0,
+  "skipped": 0,
+  "timedOut": 0,
+  "interrupted": 0,
+  "tests": []
+}

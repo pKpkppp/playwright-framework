@@ -1,0 +1,11 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="61.622061999998984">
+<testsuite name="Add University.spec.js" timestamp="2026-06-26T14:24:07.806Z" hostname="chromium" tests="1" failures="0" skipped="0" time="57.732" errors="0">
+<testcase name="Create University" classname="Add University.spec.js" time="57.732">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\artifacts\Add University-Create-University-chromium\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

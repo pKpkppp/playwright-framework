@@ -1,0 +1,25 @@
+{
+  "runId": "2026-06-26T10-38-40-614Z",
+  "startedAt": "2026-06-26T10:38:40.614Z",
+  "endedAt": "2026-06-26T10:38:52.543Z",
+  "status": "passed",
+  "total": 1,
+  "passed": 1,
+  "failed": 0,
+  "skipped": 0,
+  "timedOut": 0,
+  "interrupted": 0,
+  "tests": [
+    {
+      "title": " > chromium > Edit student.spec.js > Edit Student Name",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 7893,
+      "retry": 0,
+      "errors": [],
+      "attachments": [
+        "screenshots\\chromium-Edit-student-spec-js-Edit-Student-Name-2026-06-26T10-38-40-614Z.png"
+      ]
+    }
+  ]
+}

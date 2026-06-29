@@ -1,0 +1,25 @@
+{
+  "runId": "2026-06-26T14-24-06-520Z",
+  "startedAt": "2026-06-26T14:24:06.520Z",
+  "endedAt": "2026-06-26T14:25:08.779Z",
+  "status": "passed",
+  "total": 1,
+  "passed": 1,
+  "failed": 0,
+  "skipped": 0,
+  "timedOut": 0,
+  "interrupted": 0,
+  "tests": [
+    {
+      "title": " > chromium > Add University.spec.js > Create University",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 57732,
+      "retry": 0,
+      "errors": [],
+      "attachments": [
+        "screenshots\\chromium-Add-University-spec-js-Create-University-2026-06-26T14-24-06-520Z.png"
+      ]
+    }
+  ]
+}

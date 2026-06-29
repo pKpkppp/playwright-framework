@@ -1,0 +1,7 @@
+2026-06-24T13:36:29.712Z Run started: 2026-06-24T13:36:28.453Z
+2026-06-24T13:36:29.712Z Total tests: 1
+2026-06-24T13:36:29.712Z Workers: 1
+2026-06-24T13:37:12.646Z FAILED |  > chromium > StudentDetail.spec.js > Student Documents Validation | 41609ms
+2026-06-24T13:37:14.764Z Run finished: 2026-06-24T13:37:14.745Z
+2026-06-24T13:37:14.764Z Status: failed
+2026-06-24T13:37:14.764Z Summary: C:\Users\PrashantKumar\Desktop\Automation Framework\Playwright Automation Setu OS\reports\summary-2026-06-24T13-36-28-453Z.json
